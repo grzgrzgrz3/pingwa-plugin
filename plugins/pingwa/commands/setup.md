@@ -1,5 +1,5 @@
 ---
-name: pingwa-setup
+name: setup
 description: Set up pingwa WhatsApp notifications — get an API key and wire the hooks
 ---
 

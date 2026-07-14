@@ -11,7 +11,7 @@ risks your personal WhatsApp account.
 /plugin install pingwa@pingwa-plugin
 ```
 
-Then run `/pingwa-setup`: send `join` on WhatsApp to get a `pw_...` key, export
+Then run `/pingwa:setup`: send `join` on WhatsApp to get a `pw_...` key, export
 `PINGWA_KEY`, and you're done. Full plugin docs: [`plugins/pingwa/README.md`](plugins/pingwa/README.md).
 
 ## What you get

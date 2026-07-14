@@ -15,7 +15,7 @@ dashboard — a `pw_...` key and you're done.
 /plugin install pingwa@pingwa-plugin
 ```
 
-Then run `/pingwa-setup` and follow the steps (get a key by sending "join" on
+Then run `/pingwa:setup` and follow the steps (get a key by sending "join" on
 WhatsApp, export `PINGWA_KEY`, test with `uvx pingwa send "hi"`).
 
 ## How it works
