@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "pingwa-plugin",
+  "description": "pingwa — WhatsApp notifications and human-in-the-loop for Claude Code.",
+  "owner": { "name": "Grzegorz Grzywacz", "email": "grzgrzgrz3@gmail.com", "url": "https://pingwa.dev" },
+  "plugins": [
+    {
+      "name": "pingwa",
+      "source": "./plugins/pingwa",
+      "description": "Ping your WhatsApp when Claude Code finishes or needs you — two-way via MCP.",
+      "version": "0.1.0",
+      "homepage": "https://pingwa.dev",
+      "license": "MIT"
+    }
+  ]
+}
