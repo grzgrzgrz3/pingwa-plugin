@@ -3,7 +3,7 @@
   "name": "pingwa",
   "displayName": "pingwa",
   "version": "0.1.0",
-  "description": "Ping your WhatsApp when Claude Code finishes or needs you — two-way notifications for agents.",
+  "description": "WhatsApp alerts and questions from any tool or agent, to you and your team. Pings your WhatsApp when Claude Code finishes or needs you.",
   "author": { "name": "Grzegorz Grzywacz", "email": "grzgrzgrz3@gmail.com", "url": "https://pingwa.dev" },
   "homepage": "https://pingwa.dev",
   "license": "MIT",

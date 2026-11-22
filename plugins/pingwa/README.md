@@ -1,12 +1,14 @@
 # pingwa — Claude Code plugin
 
-Ping your **WhatsApp** when Claude Code finishes a task or needs you. No app, no
-dashboard — a `pw_...` key and you're done.
+**WhatsApp alerts and questions from any tool or agent, to you and your team.**
+This plugin pings your WhatsApp when Claude Code finishes a task or needs you. No app,
+no dashboard — a `pw_...` key and you're done.
 
 - **When Claude needs you** (permission prompt / waiting) → WhatsApp ping. On by default.
 - **When Claude finishes a turn** → WhatsApp ping. Opt-in (`PINGWA_NOTIFY_ON_STOP=1`).
 - **Two-way** (optional): add the [pingwa MCP server](https://pingwa.dev/llms.txt)
-  so Claude can `ask` you a question and get your reply — free text or a tap.
+  so Claude can `ask` you a question and get your reply — free text or a tap. With a
+  team, `to: "team"` reaches everyone who joined and `ack` adds an "On it" button.
 
 ## Install
 
@@ -15,7 +17,7 @@ dashboard — a `pw_...` key and you're done.
 /plugin install pingwa@pingwa-plugin
 ```
 
-Then run `/pingwa:setup` and follow the steps (get a key by sending "join" on
+Then run `/pingwa:setup` and follow the steps (get a key by sending "join plugin" on
 WhatsApp, export `PINGWA_KEY`, test with `uvx pingwa send "hi"`).
 
 ## How it works
