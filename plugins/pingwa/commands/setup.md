@@ -7,8 +7,8 @@ Help the user connect pingwa so Claude Code can ping their WhatsApp when it
 finishes or needs them. Do this conversationally, one step at a time:
 
 1. **Get an API key (once, from a phone).** Tell the user to open this link on the
-   phone they want notified and send the prefilled "join" message:
-   `https://pingwa.dev` (the landing page has a QR + wa.me link).
+   phone they want notified and send the prefilled "join plugin" message:
+   `https://pingwa.dev/join/plugin` (it opens WhatsApp with the message filled in).
    pingwa replies on WhatsApp with a `pw_...` API key. An agent cannot do this
    step — the human taps it. If they already have a key, skip to step 2.
 
