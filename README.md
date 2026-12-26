@@ -26,6 +26,18 @@ MIT client, source at [pingwa-client](https://github.com/grzgrzgrz3/pingwa-clien
 Requirements: `uv`/`uvx` on PATH and `PINGWA_KEY` in the environment. Hooks never
 fail your session — any error exits 0.
 
+## Skill for OpenClaw
+
+[`skills/whatsapp-approval`](skills/whatsapp-approval/SKILL.md) is a skill for OpenClaw
+agents. It is one text file that uses `curl`.
+
+- **Ask** — before the agent spends money, deletes or publishes something, you get a
+  question with buttons on WhatsApp. No answer means not approved.
+- **Notify** — you get one WhatsApp message when a job is done or fails.
+
+To get a key, open [pingwa.dev/join/clawhub](https://pingwa.dev/join/clawhub) on your phone.
+The setup steps are in the skill.
+
 ## Privacy
 
 Messages go **only** to the phone that owns the key. Message text, keys and phone
